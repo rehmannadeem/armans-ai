@@ -52,7 +52,7 @@ AI / LLMs · n8n · APIs · Python · JavaScript · JSON
 PostgreSQL · Supabase · RAG · System Design
 Automation · Integration · Data · Infrastructure
 
-## Founder
+## Technical Co-founder
 
 Rehman Nadeem
 
