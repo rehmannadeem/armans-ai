@@ -56,7 +56,7 @@ Automation · Integration · Data · Infrastructure
 
 Rehman Nadeem
 
-Technology professional with nearly 25 years of experience across IT,
+Technical Co-founder of Armans.AI and AI mentor, with 25 years of experience across IT,
 systems, infrastructure, networking, technical operations and
 business-critical environments.
 
